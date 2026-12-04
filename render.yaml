@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: defi-national
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
